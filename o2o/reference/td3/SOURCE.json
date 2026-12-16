@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/sfujim/TD3",
+  "commit": "34770ccdcb51df6f6c7d85c1ba7e40d71b940d16",
+  "retrieved_date": "2026-12-09",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "TD3.py",
+      "git_blob_sha": "0b953d34412d86b398329afff5d4bb47f18ec5fb",
+      "url": "https://github.com/sfujim/TD3/blob/34770ccdcb51df6f6c7d85c1ba7e40d71b940d16/TD3.py",
+      "sha256": "70bec1b3b9e7c623e732c1f81d95fb30618a550919bfcbaeea31c82d54754df0"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "eec7f732facf8f3ff0753d024250cb8b2f95c467",
+      "url": "https://github.com/sfujim/TD3/blob/34770ccdcb51df6f6c7d85c1ba7e40d71b940d16/LICENSE",
+      "sha256": "5a596c473413553b1fb3e8db602e32524b20166adbbd0f58cbcda60b16e19195"
+    },
+    {
+      "path": "main.py",
+      "git_blob_sha": "a616475c7263aa5ad61093891680b6117b749550",
+      "url": "https://github.com/sfujim/TD3/blob/34770ccdcb51df6f6c7d85c1ba7e40d71b940d16/main.py",
+      "sha256": "507a93012bdd1d83f61947d7ab40074085311aecd918f610bf00fe9cc39c2f24"
+    }
+  ],
+  "adaptation": "Copied-weight numerical parity for core update; deterministic pretrained actor means and twin critics use existing RIQL/IQL network layout. Offline target critic lag is preserved at handoff; source TD3 load instead resets target critic. Runner replay and warmup recipes remain project adaptations."
+}

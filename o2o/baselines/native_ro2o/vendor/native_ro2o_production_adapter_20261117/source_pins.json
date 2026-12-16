@@ -1,0 +1,12 @@
+{
+  "official_commit": "d066702273944fa5ec15a3050c05cf30f1ce9e05",
+  "whole_module_sha256": {
+    "offline": "54d251f1db3267c4736c1dcae79a63d0988ca17ab8e52e95452568b80be879f0",
+    "online": "d2bef13d7e31fcce3ec1ec5069facc94d91aceb9fe7f14fcef569c1e1b2cad32"
+  },
+  "profile_parent_sha256": "62274d9fbdf888c301d4a0593524566b8fdf6c7974d70a75e70edfe1252e69d8",
+  "profiles_sha256": "0947278f4a9d3424d211f831420ac6f31ea574bafc106ca4d1c7cdb0bb7b1b63",
+  "corruption_sha256": "9e539971d7629892623917bdf8be04dcd1e7c1adb2582380c2a452762c2133c5",
+  "data_manifest_sha256": "0c14d1dc70b76e3c54d6fcebee04644293d7be37f77199db6549139e5b1088e5",
+  "D4RL_commit": "89141a689b0353b0dac3da5cba60da4b1b16254d"
+}

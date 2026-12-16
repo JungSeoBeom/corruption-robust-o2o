@@ -1,0 +1,218 @@
+{
+  "halfcheetah-medium-replay-v2": {
+    "source_commit": "d066702273944fa5ec15a3050c05cf30f1ce9e05",
+    "native_offline_constructor_kwargs": {
+      "beta_policy": 0.1,
+      "beta_ood": 0.0,
+      "q_smooth_eps": 0.001,
+      "policy_smooth_eps": 0.001,
+      "ood_smooth_eps": 0.0,
+      "sample_size": 10,
+      "q_ood_uncertainty_reg": 0.0,
+      "q_ood_uncertainty_reg_min": 0.0,
+      "q_ood_uncertainty_decay": 0.0,
+      "gamma": 0.99,
+      "tau": 0.005,
+      "alpha_learning_rate": 0.0003
+    },
+    "common": {
+      "critic_ensemble_size": 10,
+      "actor_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "critic_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "batch_size": 256,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0003,
+      "entropy_lr": 0.0003,
+      "discount": 0.99,
+      "target_tau": 0.005,
+      "automatic_entropy": true,
+      "target_entropy": "minus_action_dimension",
+      "normalize_reward": false,
+      "observation_normalization": "dataset observations mean/std+1e-3; both current/next and online/eval once",
+      "q_smooth_reg_hardcoded": 0.0001,
+      "q_smooth_tau_hardcoded": 0.2,
+      "reference_offline_budget": 2500000,
+      "reference_online_max_steps": 250000
+    },
+    "expected_uncertainty_after_user_1m_annotation": 0.0,
+    "online": {
+      "native_optimized_loss": "plain SAC; computed regularizers omitted from optimized loss in pinned code",
+      "utd": 1,
+      "batch_size": 256,
+      "warmup_interactions": 2500,
+      "first_update_interaction": 2500,
+      "FIFO_capacity": 250000,
+      "sampling": "Python random.sample without replacement",
+      "offline_replay_retained": false,
+      "params_targets_optimizers_and_log_alpha_transferred": true,
+      "online_corruption_rate": 0.0,
+      "original_entrypoint_forwards_task_robust_config": false,
+      "original_actual_robust_constructor_defaults": {
+        "beta_policy": 1.0,
+        "beta_ood": 0.1,
+        "q_smooth_eps": 0.01,
+        "policy_smooth_eps": 0.01,
+        "ood_smooth_eps": 0.01,
+        "sample_size": 20,
+        "q_ood_uncertainty_reg": 2.0,
+        "q_ood_uncertainty_reg_min": 0.1,
+        "q_ood_uncertainty_decay": 1e-06
+      },
+      "diagnostic_regularizers_still_consume_RNG": true,
+      "strict_500k_expected_update_calls_annotation": 497501,
+      "original_runner_overshoot_and_shared_eval_env_need_boundary_adapter": true
+    }
+  },
+  "hopper-medium-replay-v2": {
+    "source_commit": "d066702273944fa5ec15a3050c05cf30f1ce9e05",
+    "native_offline_constructor_kwargs": {
+      "beta_policy": 0.1,
+      "beta_ood": 0.5,
+      "q_smooth_eps": 0.005,
+      "policy_smooth_eps": 0.005,
+      "ood_smooth_eps": 0.01,
+      "sample_size": 20,
+      "q_ood_uncertainty_reg": 0.1,
+      "q_ood_uncertainty_reg_min": 0.0,
+      "q_ood_uncertainty_decay": 1e-06,
+      "gamma": 0.99,
+      "tau": 0.005,
+      "alpha_learning_rate": 0.0003
+    },
+    "common": {
+      "critic_ensemble_size": 10,
+      "actor_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "critic_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "batch_size": 256,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0003,
+      "entropy_lr": 0.0003,
+      "discount": 0.99,
+      "target_tau": 0.005,
+      "automatic_entropy": true,
+      "target_entropy": "minus_action_dimension",
+      "normalize_reward": false,
+      "observation_normalization": "dataset observations mean/std+1e-3; both current/next and online/eval once",
+      "q_smooth_reg_hardcoded": 0.0001,
+      "q_smooth_tau_hardcoded": 0.2,
+      "reference_offline_budget": 2500000,
+      "reference_online_max_steps": 250000
+    },
+    "expected_uncertainty_after_user_1m_annotation": 0.0,
+    "online": {
+      "native_optimized_loss": "plain SAC; computed regularizers omitted from optimized loss in pinned code",
+      "utd": 1,
+      "batch_size": 256,
+      "warmup_interactions": 2500,
+      "first_update_interaction": 2500,
+      "FIFO_capacity": 250000,
+      "sampling": "Python random.sample without replacement",
+      "offline_replay_retained": false,
+      "params_targets_optimizers_and_log_alpha_transferred": true,
+      "online_corruption_rate": 0.0,
+      "original_entrypoint_forwards_task_robust_config": false,
+      "original_actual_robust_constructor_defaults": {
+        "beta_policy": 1.0,
+        "beta_ood": 0.1,
+        "q_smooth_eps": 0.01,
+        "policy_smooth_eps": 0.01,
+        "ood_smooth_eps": 0.01,
+        "sample_size": 20,
+        "q_ood_uncertainty_reg": 2.0,
+        "q_ood_uncertainty_reg_min": 0.1,
+        "q_ood_uncertainty_decay": 1e-06
+      },
+      "diagnostic_regularizers_still_consume_RNG": true,
+      "strict_500k_expected_update_calls_annotation": 497501,
+      "original_runner_overshoot_and_shared_eval_env_need_boundary_adapter": true
+    }
+  },
+  "walker2d-medium-replay-v2": {
+    "source_commit": "d066702273944fa5ec15a3050c05cf30f1ce9e05",
+    "native_offline_constructor_kwargs": {
+      "beta_policy": 1.0,
+      "beta_ood": 0.1,
+      "q_smooth_eps": 0.01,
+      "policy_smooth_eps": 0.01,
+      "ood_smooth_eps": 0.01,
+      "sample_size": 20,
+      "q_ood_uncertainty_reg": 0.1,
+      "q_ood_uncertainty_reg_min": 0.1,
+      "q_ood_uncertainty_decay": 0.0,
+      "gamma": 0.99,
+      "tau": 0.005,
+      "alpha_learning_rate": 0.0003
+    },
+    "common": {
+      "critic_ensemble_size": 10,
+      "actor_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "critic_hidden_dims": [
+        256,
+        256,
+        256
+      ],
+      "batch_size": 256,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0003,
+      "entropy_lr": 0.0003,
+      "discount": 0.99,
+      "target_tau": 0.005,
+      "automatic_entropy": true,
+      "target_entropy": "minus_action_dimension",
+      "normalize_reward": false,
+      "observation_normalization": "dataset observations mean/std+1e-3; both current/next and online/eval once",
+      "q_smooth_reg_hardcoded": 0.0001,
+      "q_smooth_tau_hardcoded": 0.2,
+      "reference_offline_budget": 2500000,
+      "reference_online_max_steps": 250000
+    },
+    "expected_uncertainty_after_user_1m_annotation": 0.1,
+    "online": {
+      "native_optimized_loss": "plain SAC; computed regularizers omitted from optimized loss in pinned code",
+      "utd": 1,
+      "batch_size": 256,
+      "warmup_interactions": 2500,
+      "first_update_interaction": 2500,
+      "FIFO_capacity": 250000,
+      "sampling": "Python random.sample without replacement",
+      "offline_replay_retained": false,
+      "params_targets_optimizers_and_log_alpha_transferred": true,
+      "online_corruption_rate": 0.0,
+      "original_entrypoint_forwards_task_robust_config": false,
+      "original_actual_robust_constructor_defaults": {
+        "beta_policy": 1.0,
+        "beta_ood": 0.1,
+        "q_smooth_eps": 0.01,
+        "policy_smooth_eps": 0.01,
+        "ood_smooth_eps": 0.01,
+        "sample_size": 20,
+        "q_ood_uncertainty_reg": 2.0,
+        "q_ood_uncertainty_reg_min": 0.1,
+        "q_ood_uncertainty_decay": 1e-06
+      },
+      "diagnostic_regularizers_still_consume_RNG": true,
+      "strict_500k_expected_update_calls_annotation": 497501,
+      "original_runner_overshoot_and_shared_eval_env_need_boundary_adapter": true
+    }
+  }
+}

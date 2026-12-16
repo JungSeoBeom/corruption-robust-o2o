@@ -1,0 +1,10 @@
+# Optional original D4RL runtime. Use Python 3.10 on a compatible Linux host.
+# Install in a separate environment from native Gymnasium/Minari runs.
+numpy<2
+Cython<3
+gym==0.23.1
+mujoco-py==2.1.2.14
+d4rl @ git+https://github.com/Farama-Foundation/D4RL.git@d842aa194b416e564e54b0730d9f934e3e32f854
+h5py
+matplotlib
+torch

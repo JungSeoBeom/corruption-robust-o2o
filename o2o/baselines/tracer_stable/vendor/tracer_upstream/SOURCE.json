@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/MIRALab-USTC/RL-TRACER",
+  "commit": "9368016c2acd1cce1a26517471cd010d60e3fb7a",
+  "license": "MIT",
+  "files": [
+    {
+      "upstream_path": "algo/model_free/tracer.py",
+      "upstream_sha256": "918d40c387b140b29f533065dadc3b8a75d7b11b7f44270a313b1488720fa7a8",
+      "vendored_path": "tracer.py",
+      "vendored_sha256": "ad58fabfdd04a5165824e9941bc6fad060e9b925cb59d14714bd02903935b9cb"
+    },
+    {
+      "upstream_path": "algo/base_algo.py",
+      "upstream_sha256": "abc48cb34e8848d3d18ea299ce71031dbc98e80bcda8fc2fd23d0652e2a94ce5",
+      "vendored_path": "base_algo.py",
+      "vendored_sha256": "79e241f9bbcfe5de5186159621fcaf7a0aa3ca3e054e2d6e2360c03be4142151"
+    },
+    {
+      "upstream_path": "model/modules.py",
+      "upstream_sha256": "8785b754d47aa287cff1b0259f7098985b70d27197dc5937f9695b843c54949b",
+      "vendored_path": "modules.py",
+      "vendored_sha256": "64008e106035df74641a393f7fd56ee1915543bdcff3bb223663acaafba92d9b"
+    },
+    {
+      "upstream_path": "model/bayes_modules.py",
+      "upstream_sha256": "3fce5c38f15f51a56fb3d01d37d7d8abde6258a712c137dbb383ac7faee66666",
+      "vendored_path": "bayes_modules.py",
+      "vendored_sha256": "24360d4b4d8b872300980e3be83e8a4bea814cf17ec837117ca001807176afb6"
+    },
+    {
+      "upstream_path": "common/distributions.py",
+      "upstream_sha256": "82064e5371ee5c46d4522399a740db08b20ea370ad799fe28e9a6024ab329a7e",
+      "vendored_path": "distributions.py",
+      "vendored_sha256": "82064e5371ee5c46d4522399a740db08b20ea370ad799fe28e9a6024ab329a7e"
+    },
+    {
+      "upstream_path": "common/utils.py",
+      "upstream_sha256": "64a4661a745212be7df05f7fc8bafd174b3e13f8df6ddd22127d5023011d95c9",
+      "vendored_path": "utils.py",
+      "vendored_sha256": "663cb7af0f6113ffddf400fce2e56b06ef97b6585209cf95bab30f84c6a97f94",
+      "retained_definitions": [
+        "EnsembleLinear",
+        "MLP",
+        "Squeeze",
+        "Swish",
+        "_AVAILABLE_ACTIVATION",
+        "_calculate_fan_in_and_fan_out",
+        "atanh",
+        "calc_presum_tau",
+        "edac_init",
+        "fanin_init",
+        "gaussian_logprob",
+        "get_tau",
+        "huber_loss",
+        "linear_decay_fn",
+        "log",
+        "normalize_torch_data",
+        "qr_loss",
+        "soft_update_params",
+        "squash",
+        "update_params",
+        "weight_init",
+        "weight_init_v2",
+        "weight_init_v3",
+        "xavier_uniform_"
+      ]
+    }
+  ],
+  "changes": [
+    "Namespaced imports only for five source files; unused wandb and matplotlib.pyplot imports removed from tracer.py.",
+    "common/utils.py: exact source definitions for the computational dependency closure and log retained; unrelated environment/logging/plotting/CSV dependencies omitted. No computational function/class bodies changed."
+  ]
+}
