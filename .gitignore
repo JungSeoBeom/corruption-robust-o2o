@@ -7,7 +7,6 @@
 !/o2o/
 /o2o/*
 !/o2o/LICENSE.RPEX
-!/o2o/requirements-legacy.txt
 !/o2o/licenses/
 !/o2o/algorithms/
 !/o2o/baselines/
@@ -40,6 +39,7 @@
 !/o2o/baselines/native_rorl/vendor/native_rorl_prototype/
 /o2o/baselines/native_rorl/vendor/native_rorl_prototype/*
 !/o2o/baselines/native_rorl/vendor/native_rorl_prototype/upstream/
+/o2o/baselines/native_rorl/vendor/native_rorl_prototype/upstream/requirements.txt
 /o2o/baselines/native_ro2o/*
 !/o2o/baselines/native_ro2o/vendor/
 /o2o/baselines/native_ro2o/vendor/*

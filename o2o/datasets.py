@@ -137,7 +137,7 @@ def _d4rl(dataset_id, cache, backend):
             import gym
             import d4rl  # noqa: F401
         except ImportError as e:
-            raise RuntimeError('Original D4RL requires requirements-legacy.txt on a supported host. '
+            raise RuntimeError('Install the repository root requirements.txt for original D4RL on a supported host. '
                 'Use --backend gymnasium explicitly for a documented v4 simulator port; no automatic substitution.') from e
         train_env, eval_env = gym.make(dataset_id), gym.make(dataset_id)
     elif backend == 'gymnasium':

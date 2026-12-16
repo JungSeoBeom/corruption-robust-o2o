@@ -1,2 +1,10 @@
-# Original D4RL / MuJoCo 2.1 experiments: Python 3.10, Linux.
--r o2o/requirements-legacy.txt
+# Current experiment runtime: Linux, Python 3.10, MuJoCo 2.1.
+# Keep the recorded simulator and learner versions for comparable experiments.
+# This pins direct dependencies, not the entire transitive environment.
+numpy==1.23.5
+torch==2.3.1
+h5py==3.16.0
+Cython<3
+gym==0.23.1
+mujoco-py==2.1.2.14
+d4rl @ git+https://github.com/Farama-Foundation/D4RL.git@d842aa194b416e564e54b0730d9f934e3e32f854

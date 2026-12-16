@@ -27,10 +27,30 @@ export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 cd o2o
 ```
 
-Recorded runs used NumPy 1.23.5, PyTorch 2.3.1+cu121, h5py 3.16.0, Gym 0.23.1,
-D4RL 1.1, and mujoco-py 2.1.2.14. Requirements specify the compatible legacy
-environment, not a complete machine lockfile. Choose a GPU-compatible PyTorch
-build. `MUJOCO_PY_FORCE_CPU` selects the simulator build; the learner uses CUDA.
+The root `requirements.txt` is the single installation file for the supported
+runtime. It pins NumPy 1.23.5, PyTorch 2.3.1, h5py 3.16.0, Gym 0.23.1,
+mujoco-py 2.1.2.14, and the D4RL source revision used in recorded runs. Archived
+runs used PyTorch 2.3.1+cu121 and either h5py 3.11.0 or 3.16.0; consult each run's
+environment record for exact reproduction. `Cython<3` is a build constraint,
+and transitive packages are not fully locked. Choose a GPU-compatible PyTorch
+2.3.1 build. `MUJOCO_PY_FORCE_CPU` selects the simulator build; the learner uses CUDA.
+
+### What “legacy” means here
+
+- `--backend legacy` selects the original D4RL/Gym/mujoco-py environment used by
+  the current experiments. The identifier is retained in saved configurations.
+  Gymnasium/Minari support is a separate simulator port and is not installed by
+  these requirements; changing to it is an experiment change.
+- `--allow-legacy-checkpoint` enables explicit import of archived RIQL/RPEX
+  offline checkpoints. It preserves checkpoint reuse and validates their metadata.
+- `algorithms/iql.py` contains the Gaussian RIQL/RPEX implementation and shared
+  networks still used by supported learners. It is active source, not dead code.
+- `baselines/native_rorl/` and `native_ro2o/` are source snapshots, as described
+  below. `reference/rpex/` and `reference/td3/` support parity tests.
+
+The old `legacy_harness/`, dated queues, and archived environments are excluded
+from `main`. The redundant `requirements-legacy.txt` and RORL's obsolete upstream
+installer have also been removed; install from the repository root.
 
 ## IQL / RIQL → SAC / TD3
 
@@ -146,9 +166,9 @@ from the SAC/TD3 comparison protocol above.
 configuration, and their internal dependencies. `baselines/native_ro2o/`
 preserves upstream offline/online learner modules and task profiles. Neither
 has a supported launch command in this release. Incomplete old production
-adapters and obsolete framework ports are excluded. Their original dependencies
-(including RORL's historical requirements) are reference information and are
-not installed by the root requirements.
+adapters, obsolete framework ports, and RORL's conflicting historical installer
+are excluded. Snapshot-only dependencies are not installed by the root
+requirements; consult the pinned upstream revisions before integrating these learners.
 
 ## Checks and sources
 
